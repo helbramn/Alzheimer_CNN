@@ -1,0 +1,1280 @@
+y_true,y_pred,class_name_true,class_name_pred
+0,2,Mild Impairment,No Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,2,Mild Impairment,No Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,2,Mild Impairment,No Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,3,Mild Impairment,Very Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+0,0,Mild Impairment,Mild Impairment
+1,1,Moderate Impairment,Moderate Impairment
+1,1,Moderate Impairment,Moderate Impairment
+1,1,Moderate Impairment,Moderate Impairment
+1,1,Moderate Impairment,Moderate Impairment
+1,1,Moderate Impairment,Moderate Impairment
+1,1,Moderate Impairment,Moderate Impairment
+1,1,Moderate Impairment,Moderate Impairment
+1,1,Moderate Impairment,Moderate Impairment
+1,1,Moderate Impairment,Moderate Impairment
+1,1,Moderate Impairment,Moderate Impairment
+1,1,Moderate Impairment,Moderate Impairment
+1,1,Moderate Impairment,Moderate Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,0,No Impairment,Mild Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,3,No Impairment,Very Mild Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,0,No Impairment,Mild Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,0,No Impairment,Mild Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,0,No Impairment,Mild Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,3,No Impairment,Very Mild Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,3,No Impairment,Very Mild Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,3,No Impairment,Very Mild Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+2,2,No Impairment,No Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,2,Very Mild Impairment,No Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,2,Very Mild Impairment,No Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,2,Very Mild Impairment,No Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,2,Very Mild Impairment,No Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,0,Very Mild Impairment,Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,2,Very Mild Impairment,No Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,0,Very Mild Impairment,Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,2,Very Mild Impairment,No Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,0,Very Mild Impairment,Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,2,Very Mild Impairment,No Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,2,Very Mild Impairment,No Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,2,Very Mild Impairment,No Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,2,Very Mild Impairment,No Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,2,Very Mild Impairment,No Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,2,Very Mild Impairment,No Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,0,Very Mild Impairment,Mild Impairment
+3,2,Very Mild Impairment,No Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,2,Very Mild Impairment,No Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,2,Very Mild Impairment,No Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,2,Very Mild Impairment,No Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,2,Very Mild Impairment,No Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,2,Very Mild Impairment,No Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,2,Very Mild Impairment,No Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,2,Very Mild Impairment,No Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,2,Very Mild Impairment,No Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,2,Very Mild Impairment,No Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,2,Very Mild Impairment,No Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,2,Very Mild Impairment,No Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,2,Very Mild Impairment,No Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment
+3,3,Very Mild Impairment,Very Mild Impairment

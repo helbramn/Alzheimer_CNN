@@ -1,0 +1,1 @@
+See README.md for full instructions. Key steps: set BASE_DIR in src/config.py, install with `python -m pip install -r requirements.txt`, run `python src/train_eval.py`, and check outputs/ for artifacts.

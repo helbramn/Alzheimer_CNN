@@ -1,0 +1,30 @@
+{
+  "accuracy": 0.9679437060203284,
+  "macro_f1": 0.9750419238372251,
+  "per_class": {
+    "Mild Impairment": {
+      "precision": 0.9562841530054644,
+      "recall": 0.9776536312849162,
+      "f1": 0.9668508287292817,
+      "support": 179
+    },
+    "Moderate Impairment": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 12
+    },
+    "No Impairment": {
+      "precision": 0.9575757575757575,
+      "recall": 0.9875,
+      "f1": 0.9723076923076923,
+      "support": 640
+    },
+    "Very Mild Impairment": {
+      "precision": 0.9882075471698113,
+      "recall": 0.9352678571428571,
+      "f1": 0.9610091743119266,
+      "support": 448
+    }
+  }
+}
